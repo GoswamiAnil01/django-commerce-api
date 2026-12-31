@@ -8,7 +8,7 @@ Modular e-commerce REST API demonstrating clean Django models, filtering, cart/o
 - **Testing & DevOps:** pytest-django, Docker Compose, GitHub Actions CI
 
 ## Milestone Roadmap
-- [ ] M1: Django + DRF project scaffold with health endpoint and environment-based DB config
+- [x] M1: Django + DRF project scaffold with health endpoint and environment-based DB config
 - [ ] M2: Product & Category models, admin registration, and seed management command
 - [ ] M3: Read-only Products API with search, category filter, and pagination
 - [ ] M4: Cart & Order models with server-side total calculation
