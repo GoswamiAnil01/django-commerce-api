@@ -9,7 +9,7 @@ Modular e-commerce REST API demonstrating clean Django models, filtering, cart/o
 
 ## Milestone Roadmap
 - [x] M1: Django + DRF project scaffold with health endpoint and environment-based DB config
-- [ ] M2: Product & Category models, admin registration, and seed management command
+- [x] M2: Product & Category models, admin registration, and seed management command
 - [ ] M3: Read-only Products API with search, category filter, and pagination
 - [ ] M4: Cart & Order models with server-side total calculation
 - [ ] M5: Order creation & status transition endpoints with validation
